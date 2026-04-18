@@ -32,3 +32,4 @@ forge test
 2. Publish a public commitment page
 3. Submit proof and mark it complete
 4. Claim refund or let beneficiary claim penalty after expiry
+# TrustDrop
